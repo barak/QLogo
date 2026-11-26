@@ -10,7 +10,7 @@ Build-Depends: debhelper-compat (= 14),
 	cmake,
 	qt6-base-dev,
 	qt6-svg-dev,
-	llvm-22-dev,
+	llvm-dev,
 	libncurses-dev,
 	libqt6sql6-sqlite,
 
