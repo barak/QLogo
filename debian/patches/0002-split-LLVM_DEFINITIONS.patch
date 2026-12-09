@@ -19,6 +19,9 @@ which leaves the __STDC_* macros undefined.  On i386 LLVM also passes
 and glibc's "#if _FILE_OFFSET_BITS == 64" then fails to compile
 ("token '=' is not valid in preprocessor expressions").
 ---
+ qlogo/CMakeLists.txt | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
 diff --git a/qlogo/CMakeLists.txt b/qlogo/CMakeLists.txt
 index 1dd19db..1c8d81f 100644
 --- a/qlogo/CMakeLists.txt

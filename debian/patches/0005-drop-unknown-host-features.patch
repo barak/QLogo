@@ -15,6 +15,9 @@ which then fail.  Filter the detected features down to those the
 target knows.  Also works with LLVM 21/22, where getMCSubtargetInfo()
 returns a pointer and SubtargetFeatureKV has a Key member.
 ---
+ qlogo/compiler/compiler.cpp | 57 ++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 56 insertions(+), 1 deletion(-)
+
 diff --git a/qlogo/compiler/compiler.cpp b/qlogo/compiler/compiler.cpp
 index 6c9bb8d..57f6f40 100644
 --- a/qlogo/compiler/compiler.cpp

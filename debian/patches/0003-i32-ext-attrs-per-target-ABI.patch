@@ -16,6 +16,10 @@ of spaces.
 Ask TargetLibraryInfo which extension attribute the target needs, and
 keep the previous unconditional extension on AArch64.
 ---
+ include/compiler.h                    |  4 +--
+ include/workspace/jit_export_traits.h | 61 +++++++++++++++++++++++++++++++----
+ 2 files changed, 57 insertions(+), 8 deletions(-)
+
 diff --git a/include/compiler.h b/include/compiler.h
 index 983ff42..f11aa61 100644
 --- a/include/compiler.h

@@ -10,6 +10,9 @@ On s390x <pthread.h> pulls in <asm/types.h>, which has its own
 include <asm/types.h> first and rename ours with a macro.  (Upstream
 might prefer to rename addr_t outright.)
 ---
+ include/compiler_types.h | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
 diff --git a/include/compiler_types.h b/include/compiler_types.h
 index 7267269..1f5c745 100644
 --- a/include/compiler_types.h

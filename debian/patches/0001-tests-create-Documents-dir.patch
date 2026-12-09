@@ -12,6 +12,9 @@ open file".  Create it, and set XDG_CONFIG_HOME inside the scratch
 HOME so a tester's user-dirs.dirs cannot redirect test files into
 their real Documents folder.
 ---
+ tests/console/test.sh | 4 ++++
+ 1 file changed, 4 insertions(+)
+
 diff --git a/tests/console/test.sh b/tests/console/test.sh
 index c84e129..c91b0d6 100755
 --- a/tests/console/test.sh
