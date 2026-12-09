@@ -1,0 +1,30 @@
+From: "Barak A. Pearlmutter" <bap@debian.org>
+Date: Wed, 9 Dec 2026 15:00:00 +0000
+Subject: Avoid clash with the s390 kernel headers' addr_t
+
+Forwarded: no
+
+On s390x <pthread.h> pulls in <asm/types.h>, which has its own
+"typedef unsigned long addr_t", so compiler_types.h fails with
+"conflicting declaration 'typedef uint64_t* addr_t'".  On s390 only,
+include <asm/types.h> first and rename ours with a macro.  (Upstream
+might prefer to rename addr_t outright.)
+---
+diff --git a/include/compiler_types.h b/include/compiler_types.h
+index 7267269..1f5c745 100644
+--- a/include/compiler_types.h
++++ b/include/compiler_types.h
+@@ -17,6 +17,13 @@
+ #include <llvm/ExecutionEngine/Orc/Core.h>
+ #include <llvm/IR/Value.h>
+ 
++#if defined(__s390__)
++// The s390 kernel headers (via <pthread.h>) define their own addr_t.
++// Make sure theirs is already seen, then give ours a distinct name.
++#include <asm/types.h>
++#define addr_t qlogo_addr_t
++#endif
++
+ typedef uint64_t *addr_t;
+ 
+ #ifdef _MSC_VER

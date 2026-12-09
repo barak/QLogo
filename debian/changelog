@@ -1,3 +1,14 @@
+qlogo (1.02-3) unstable; urgency=medium
+
+  * Split LLVM_DEFINITIONS into a list; fixes FTBFS on i386
+  * Sign/zero-extend 32-bit ints in JIT calls to host functions as the
+    target ABI requires; fixes FORM test failure on ppc64el and others
+  * Avoid addr_t clash with s390 kernel headers; fixes FTBFS on s390x
+  * Drop host CPU features LLVM does not recognize, silencing a warning
+    that broke every test on riscv64
+
+ -- Barak A. Pearlmutter <bap@debian.org>  Wed, 09 Dec 2026 18:37:58 +0000
+
 qlogo (1.02-2) unstable; urgency=medium
 
   * Patch console test harness to create $HOME/Documents, where 1.02
