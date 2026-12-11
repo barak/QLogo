@@ -1,5 +1,0 @@
-0001-tests-create-Documents-dir.patch
-0002-split-LLVM_DEFINITIONS.patch
-0003-i32-ext-attrs-per-target-ABI.patch
-0004-s390x-addr_t-clash.patch
-0005-drop-unknown-host-features.patch
