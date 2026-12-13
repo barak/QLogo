@@ -1,9 +1,9 @@
-qlogo (1.03-1) UNRELEASED; urgency=medium
+qlogo (1.03-1) unstable; urgency=medium
 
   * Merge upstream
   * Remove upstreamed quilt patches
 
- -- Barak A. Pearlmutter <bap@debian.org>  Fri, 11 Dec 2026 12:14:51 +0000
+ -- Barak A. Pearlmutter <bap@debian.org>  Sun, 13 Dec 2026 12:13:58 +0000
 
 qlogo (1.02-3) unstable; urgency=medium
 
